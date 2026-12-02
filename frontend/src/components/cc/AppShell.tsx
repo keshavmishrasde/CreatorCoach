@@ -36,16 +36,13 @@ const SIDEBAR_NAV = [
 
 export function Logo({ compact = false }: { compact?: boolean }) {
   return (
-    <span className="inline-flex items-center gap-2.5">
-      <span className="relative inline-flex size-9 shrink-0 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-xs">
-        <Zap className="size-4.5 fill-current" aria-hidden />
-      </span>
-      {!compact && (
-        <span className="font-display text-[17px] font-bold tracking-tight text-foreground">
-          Creator<span className="text-primary">Coach</span>
-        </span>
-      )}
-    </span>
+    <img
+      src={compact ? "/logo.png" : "/logo-full.png"}
+      alt="Creator Coach"
+      className={
+        compact ? "size-11 shrink-0 object-contain" : "h-auto w-32 shrink-0 sm:w-36 lg:w-44"
+      }
+    />
   );
 }
 
